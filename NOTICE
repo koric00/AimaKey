@@ -1,0 +1,18 @@
+AimaKey
+Copyright 2026 AimaKey contributors
+
+本项目包含移植自 OpenRide 的代码，并做了修改（由 Kotlin 改写为 Swift，只保留部分功能）：
+This product includes code ported to Swift, with modifications, from:
+
+  OpenRide — https://github.com/kenvix/OpenRide
+  Licensed under the Apache License, Version 2.0
+
+涉及文件：
+  AimaKit/Sources/AimaKit/AimaCloud.swift
+  AimaKit/Sources/AimaKit/StandardCodec.swift
+  AimaKit/Sources/AimaKit/StandardVehicleDriver.swift
+  AimaKit/Sources/AimaKit/VehicleKey.swift
+  AimaKit/Sources/AimaKit/VehicleSettings.swift
+  AimaKit/Tests/AimaKitTests/（测试向量）
+
+“爱玛”“AIMA”及相关车型名称是其权利人的商标，这里只用于说明兼容性，不在 Apache-2.0 授权范围内。

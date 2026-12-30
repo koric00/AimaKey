@@ -250,6 +250,13 @@ final class VehicleController {
     // MARK: 私有
 
     private func ensureSession() async throws {
+        #if DEBUG
+        // 演示模式没有真车，直接显示为已连接、已设防、未上电。
+        if DemoCloudHTTP.enabled {
+            if phase != .ready { (phase, isLocked, isPowered) = (.ready, isLocked ?? true, isPowered ?? false) }
+            return
+        }
+        #endif
         if isReady, transport?.isConnected == true { return }
         guard key.protocol.isSupported, let k1 = key.k1 else {
             throw AimaError.invalidKey("此车辆使用旧款蓝牙模块（\(key.protocol.rawValue)），本版本暂不支持")
